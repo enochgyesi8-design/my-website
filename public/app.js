@@ -31,6 +31,7 @@ function addApplication(application) {
         <strong>${escapeHtml(application.firstName)} ${escapeHtml(application.lastName)}</strong>
         <small>${escapeHtml(application.gradeLevel)} · ${escapeHtml(application.id)}</small>
         <span class="status ${statusClass(application.status)}">${escapeHtml(application.status)}</span>`;
+    <div><button onclick="admitApplication('${application.id}')">Admit</button> <button onclick="deleteApplication('${application.id}')">Delete</button></div>
     recentList.prepend(card);
 }
 
