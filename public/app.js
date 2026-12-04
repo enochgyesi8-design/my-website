@@ -36,6 +36,21 @@ function addApplication(application) {
     recentList.prepend(card);
 }
 
+async function deleteApplication(id) {
+  if (!confirm("Delete this applicant?")) return;
+  await fetch(`/api/applications/${id}`, { method: 'DELETE' });
+  location.reload();
+}
+
+async function admitApplication(id) {
+  await fetch(`/api/applications/${id}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ status: 'Admitted' })
+  });
+  location.reload();
+}
+
 async function loadApplications() {
     try {
         const response = await fetch('/api/applications');
