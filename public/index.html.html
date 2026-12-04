@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Press Preparatory School | Admissions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner"><span>Admissions Office: +233 245097816 / +233 595717937</span><span>Mon–Fri, 8:00 AM–4:00 PM</span></div></header>
+<nav class="nav"><div class="nav-inner"><div class="brand"><div class="crest">🎓</div><div><strong>Golden Press Preparatory</strong><small>Excellence • Character • Service</small></div></div><div class="nav-links"><a href="#admission">Admissions</a><a class="apply-btn" href="#admission">Apply Now</a></div></div></nav>
+<section class="hero"><div class="hero-inner"><div><div class="eyebrow">2026/2027 Admissions</div><h1>Complete Student<br>Admission Application</h1><p>Applications are open from Nursery through Form 3.</p></div><aside class="hero-card"><h3>Application Sections</h3><div><span>Student</span><strong>5 sections</strong></div><div><span>Guardian</span><strong>Required</strong></div><div><span>Status</span><strong>Review</strong></div></aside></div></section>
+<main class="main" id="admission">
+<section class="panel">
+<h2>Admission Application</h2><p class="panel-subtitle">Fields marked <span class="required">*</span> are required.</p>
+<form id="admissionForm">
+<div class="section-title"><span class="step">1</span><h3>Student Personal Information</h3></div>
+<div class="form-grid">
+<div class="field"><label for="firstName">First Name *</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+<div class="field"><label for="middleName">Middle Name</label><input id="middleName" name="middleName"></div>
+<div class="field"><label for="lastName">Last Name / Surname *</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
+<div class="field"><label for="preferredName">Preferred Name</label><input id="preferredName" name="preferredName"></div>
+<div class="field"><label for="dateOfBirth">Date of Birth *</label><input id="dateOfBirth" name="dateOfBirth" type="date" required></div>
+<div class="field"><label for="placeOfBirth">Place of Birth</label><input id="placeOfBirth" name="placeOfBirth"></div>
+<div class="field"><label for="gender">Gender *</label><select id="gender" name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option></select></div>
+<div class="field"><label for="nationality">Nationality *</label><input id="nationality" name="nationality" value="Ghanaian" required></div>
+<div class="field"><label for="religion">Religion</label><input id="religion" name="religion"></div>
+<div class="field"><label for="language">Home Language</label><input id="language" name="language" placeholder="e.g. English, Twi"></div>
+</div>
+
+<div class="section-title"><span class="step">2</span><h3>Academic Placement</h3></div>
+<div class="form-grid">
+<div class="field"><label for="academicYear">Academic Year *</label><select id="academicYear" name="academicYear" required><option value="">Select year</option><option>2026/2027</option><option>2027/2028</option></select></div>
+<div class="field"><label for="term">Entry Term *</label><select id="term" name="term" required><option value="">Select term</option><option>First Term</option><option>Second Term</option><option>Third Term</option></select></div>
+<div class="field full"><label for="gradeLevel">Class Applying For *</label><select id="gradeLevel" name="gradeLevel" required><option value="">Select class</option><optgroup label="Nursery"><option>Creche</option><option>Nursery 1</option><option>Nursery 2</option></optgroup><optgroup label="Primary"><option>Kindergarten 1</option><option>Kindergarten 2</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option></optgroup><optgroup label="Junior High"><option>Form 1</option><option>Form 2</option><option>Form 3</option></optgroup></select></div>
+<div class="field"><label for="previousSchool">Previous School</label><input id="previousSchool" name="previousSchool"></div>
+<div class="field"><label for="previousClass">Last/Previous Class</label><input id="previousClass" name="previousClass"></div>
+<div class="field full"><label for="reasonForTransfer">Reason for Changing/Starting School</label><textarea id="reasonForTransfer" name="reasonForTransfer"></textarea></div>
+</div>
+
+<div class="section-title"><span class="step">3</span><h3>Health and Special Information</h3></div>
+<div class="form-grid">
+<div class="field"><label for="bloodGroup">Blood Group</label><input id="bloodGroup" name="bloodGroup" placeholder="e.g. O+"></div>
+<div class="field"><label for="genotype">Genotype</label><input id="genotype" name="genotype" placeholder="e.g. AA"></div>
+<div class="field full"><label for="allergies">Known Allergies</label><textarea id="allergies" name="allergies" placeholder="List allergies or state None"></textarea></div>
+<div class="field full"><label for="medicalConditions">Medical Conditions or Special Needs</label><textarea id="medicalConditions" name="medicalConditions" placeholder="Include medication, disability support or special requirements"></textarea></div>
+</div>
+
+<div class="section-title"><span class="step">4</span><h3>Guardian and Contact Information</h3></div>
+<div class="form-grid">
+<div class="field"><label for="guardianName">Guardian Full Name *</label><input id="guardianName" name="guardianName" required></div>
+<div class="field"><label for="guardianRelationship">Relationship to Student *</label><select id="guardianRelationship" name="guardianRelationship" required><option value="">Select relationship</option><option>Parent</option><option>Guardian</option><option>Sibling</option><option>Grandparent</option><option>Other</option></select></div>
+<div class="field"><label for="guardianPhone">Primary Phone *</label><input id="guardianPhone" name="guardianPhone" type="tel" required></div>
+<div class="field"><label for="guardianAltPhone">Alternate Phone</label><input id="guardianAltPhone" name="guardianAltPhone" type="tel"></div>
+<div class="field"><label for="guardianEmail">Email Address *</label><input id="guardianEmail" name="guardianEmail" type="email" autocomplete="email" required></div>
+<div class="field"><label for="guardianOccupation">Occupation</label><input id="guardianOccupation" name="guardianOccupation"></div>
+<div class="field full"><label for="address">Residential Address *</label><textarea id="address" name="address" required></textarea></div>
+</div>
+
+<div class="section-title"><span class="step">5</span><h3>Emergency Contact and Consent</h3></div>
+<div class="form-grid">
+<div class="field"><label for="emergencyName">Emergency Contact Name *</label><input id="emergencyName" name="emergencyName" required></div>
+<div class="field"><label for="emergencyPhone">Emergency Contact Phone *</label><input id="emergencyPhone" name="emergencyPhone" type="tel" required></div>
+<div class="field full"><label for="emergencyRelationship">Emergency Contact Relationship</label><input id="emergencyRelationship" name="emergencyRelationship"></div>
+<div class="field full"><label><input type="checkbox" name="consent" value="yes" required> I confirm that the information provided is accurate and consent to its use for school admission processing. *</label></div>
+</div>
+<button class="submit-btn" id="submitButton" type="submit">Submit Complete Application</button>
+</form>
+</section>
+<aside class="panel side-panel"><h2>Application Guide</h2><div class="progress-list"><div class="progress-item"><div class="progress-icon">✓</div><div><strong>Complete the Form</strong><span>Provide accurate student details</span></div></div><div class="progress-item"><div class="progress-icon">◎</div><div><strong>School Review</strong><span>Admissions office processes it</span></div></div><div class="progress-item"><div class="progress-icon">◷</div><div><strong>Interview & Assessment</strong><span>The guardian will be contacted</span></div></div></div><h3>Recent Applications</h3><div id="recentApplications"><p class="empty-state">No applications submitted yet.</p></div></aside>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body>
+</html>
